@@ -213,7 +213,7 @@ Resources:
     Properties:
       Name: 'Practica2-ALB'
       Type: 'application'
-      Scheme: 'internet-facing'
+      Scheme: 'internal'
       Subnets:
         - !Ref PublicSubnetA
         - !Ref PublicSubnetB
